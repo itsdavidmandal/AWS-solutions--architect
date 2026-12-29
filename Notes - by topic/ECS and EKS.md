@@ -1,0 +1,1 @@
+![](attachments/Pasted%20image%2020251209185746.png)

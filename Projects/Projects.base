@@ -1,0 +1,6 @@
+filters:
+  and:
+    - file.hasTag("projects")
+views:
+  - type: table
+    name: Table
